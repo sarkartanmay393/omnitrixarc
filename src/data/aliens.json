@@ -1,0 +1,841 @@
+[
+  {
+    "id": "heatblast",
+    "name": "Heatblast",
+    "species": "Pyronite",
+    "homeworld": "Pyros",
+    "powers": [
+      "Fire and magma projection",
+      "Flame-jet flight",
+      "Lava surfing on torn-up rock slabs",
+      "Near-total heat and cold immunity",
+      "Absorbing and redirecting external flame"
+    ],
+    "powerTypes": ["fire", "flight"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "And Then There Were 10" },
+    "forms": {
+      "original": {
+        "design_notes": "The very first transformation — a living furnace of coal-dark rock plates over a molten core, with a head that burns like a campfire.",
+        "powers_delta": [
+          "Baseline form: fireballs, flame streams, and heat shields",
+          "Flight achieved by riding a torn-up slab of rock like a surfboard"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Sharper, cleaner rock plating with brighter lava seams and a taller flame crest — used by both the 11- and 16-year-old Ben.",
+        "powers_delta": [
+          "+ Self-propelled flight on flame jets, no rock board needed",
+          "+ Tighter control: fire tornadoes and focused heat-beam bursts",
+          "≈ Core kit unchanged after years off the dial"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "fourarms",
+    "name": "Four Arms",
+    "species": "Tetramand",
+    "homeworld": "Khoros",
+    "powers": [
+      "Immense four-armed strength",
+      "Shockwave claps and ground pounds",
+      "Hardened, damage-resistant hide",
+      "Building-clearing leaps"
+    ],
+    "powerTypes": ["strength"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Washington B.C." },
+    "forms": {
+      "original": {
+        "design_notes": "A twelve-foot red powerhouse with four eyes, a black-striped white suit, and knuckles like wrecking balls.",
+        "powers_delta": [
+          "Baseline form: raw lifting power, ground-pound shockwaves, thunderclap stuns"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": {
+        "design_notes": "Recast in the black-and-green Ultimatrix-era suit — heavier build, two eyes instead of four, and a meaner jawline.",
+        "powers_delta": [
+          "≈ Same power set; the redesign trades two eyes for bulk",
+          "+ More disciplined grappling from an older, trained Ben"
+        ],
+        "image": null
+      },
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "The most dramatic redesign on the roster: ponytail, horseshoe-mustache skin folds, and spiked shoulder pads.",
+        "powers_delta": [
+          "+ Spiked pauldrons double as shoulder-check weapons",
+          "≈ Strength unchanged — still the go-to heavy hitter"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "xlr8",
+    "name": "XLR8",
+    "species": "Kineceleran",
+    "homeworld": "Kinet",
+    "powers": [
+      "Sprints past 300 mph",
+      "Time-slowed reflexes and perception",
+      "Tornado creation by running in circles",
+      "Scythe-like claws",
+      "Running on water and up walls"
+    ],
+    "powerTypes": ["speed"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "And Then There Were 10" },
+    "forms": {
+      "original": {
+        "design_notes": "A blue velociraptor on ball-bearing feet, with a whip tail and a wraparound visor that snaps shut at speed.",
+        "powers_delta": [
+          "Baseline form: hit-and-run strikes, tornado laps, water-running"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Back after a long absence with a slimmer chassis, longer tail striping, and a redesigned visor.",
+        "powers_delta": [
+          "≈ Power set intact after years benched in favor of Jetray",
+          "+ Sharper cornering — drift turns without losing momentum"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "diamondhead",
+    "name": "Diamondhead",
+    "species": "Petrosapien",
+    "homeworld": "Petropia",
+    "powers": [
+      "Organic crystal body, nearly indestructible",
+      "Crystal shard volleys",
+      "Growing walls, ramps, and prisons from the ground",
+      "Refracting energy beams off his body",
+      "Regrowing shattered limbs"
+    ],
+    "powerTypes": ["strength", "energy"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "And Then There Were 10" },
+    "forms": {
+      "original": {
+        "design_notes": "A jade crystal golem with blade-tipped forearms and a crest of raw gemstone jutting from his back.",
+        "powers_delta": [
+          "Baseline form: shard projectiles, blade arms, beam refraction"
+        ],
+        "image": null
+      },
+      "alienForce": {
+        "design_notes": "Re-unlocked during the Vilgax arc with squarer shoulders, a darker bodysuit, and back crystals swept higher.",
+        "powers_delta": [
+          "+ Large-scale terraforming: crystal ramps and cages grown from the floor",
+          "+ Key to Chromastone's rebirth — his crystal carries Petrosapien legacy code"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Carries the Alien Force look with minor plating tweaks under the Ultimatrix dial.",
+        "powers_delta": [
+          "≈ No new powers — a refinement era for an already complete kit"
+        ],
+        "image": null
+      },
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Bulkier chest crystal, a green sash-style uniform, and head crystals swept further back.",
+        "powers_delta": [
+          "+ Shard-launch volume way up — can blanket a battlefield",
+          "≈ Regeneration showcased more than in any earlier era"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "greymatter",
+    "name": "Grey Matter",
+    "species": "Galvan",
+    "homeworld": "Galvan Prime",
+    "powers": [
+      "Galvan super-intellect",
+      "Five-inch frame for infiltration",
+      "Sticky pads for climbing",
+      "Piloting and rewiring machinery from inside",
+      "Surprisingly sharp bite"
+    ],
+    "powerTypes": ["intellect", "stealth"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Washington B.C." },
+    "forms": {
+      "original": {
+        "design_notes": "A five-inch grey frog-like genius wearing the Omnitrix like a backpack — usually the accidental transformation.",
+        "powers_delta": [
+          "Baseline form: brains over brawn — vents, wiring ducts, and hijacked enemy machinery"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": {
+        "design_notes": "A rare pick this era — the same tiny frame in green-and-black Ultimatrix styling.",
+        "powers_delta": [
+          "≈ Unchanged; the smart play whenever stealth beats strength"
+        ],
+        "image": null
+      },
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Bigger eyes, whisker-like face ridges, and a cleaner silhouette.",
+        "powers_delta": [
+          "+ Ben finally uses the intellect on purpose instead of by accident"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "upgrade",
+    "name": "Upgrade",
+    "species": "Galvanic Mechamorph",
+    "homeworld": "Galvan B",
+    "powers": [
+      "Merging with and possessing technology",
+      "Upgrading machines far beyond spec",
+      "Liquid-metal elasticity",
+      "Plasma beam fired from the eye"
+    ],
+    "powerTypes": ["tech", "energy"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Permanent Retirement" },
+    "forms": {
+      "original": {
+        "design_notes": "An obsidian liquid-metal body traced with glowing green circuit lines and a single cyclops eye.",
+        "powers_delta": [
+          "Baseline form: melts over any machine and turns it into a superweapon"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Seen mostly in young-Ben flashbacks — thicker circuitry lines and a broader silhouette.",
+        "powers_delta": [
+          "≈ Same possession suite",
+          "+ Shown hard-merging with alien tech, not just Earth machinery"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "ripjaws",
+    "name": "Ripjaws",
+    "species": "Piscciss Volann",
+    "homeworld": "Piscciss",
+    "powers": [
+      "Steel-shearing bite",
+      "Deep-sea swimming speed",
+      "Legs fuse into a tail in water",
+      "Bioluminescent angler lure",
+      "Pressure-proof hide"
+    ],
+    "powerTypes": ["aquatic", "strength"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "The Krakken" },
+    "forms": {
+      "original": {
+        "design_notes": "An angler-fish nightmare — pale armored hide, needle teeth, and a glowing lure dangling over the jaws.",
+        "powers_delta": [
+          "Baseline form: underwater specialist, nearly useless when beached",
+          "− Dries out fast on land; minutes of air time at best"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Longer and more eel-like, with a segmented tail and an even toothier profile.",
+        "powers_delta": [
+          "+ Faster serpentine swimming",
+          "≈ Still water-bound — the dehydration weakness never went away"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "stinkfly",
+    "name": "Stinkfly",
+    "species": "Lepidopterran",
+    "homeworld": "Lepidopterra",
+    "powers": [
+      "Four-winged agile flight",
+      "Immobilizing slime jets from the eye stalks",
+      "Blade-tipped tail",
+      "Four independently swiveling eyes"
+    ],
+    "powerTypes": ["flight"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Washington B.C." },
+    "forms": {
+      "original": {
+        "design_notes": "A bug-eyed dragonfly with mismatched insect plating and a permanent smell problem.",
+        "powers_delta": [
+          "Baseline form: aerial harassment and goo-glue pinning shots"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Sleeker head, longer eye stalks, and neater wing venation.",
+        "powers_delta": [
+          "+ Goo variants: slick spills and fast-setting adhesive mixes",
+          "≈ Same arsenal otherwise"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "wildmutt",
+    "name": "Wildmutt",
+    "species": "Vulpimancer",
+    "homeworld": "Vulpin",
+    "powers": [
+      "Eyeless perception via ultra-keen smell and hearing",
+      "Predator agility and pounce attacks",
+      "Claws and fangs",
+      "Scent tracking across miles"
+    ],
+    "powerTypes": ["speed", "strength"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "And Then There Were 10" },
+    "forms": {
+      "original": {
+        "design_notes": "An eyeless orange beast that reads the world through flared neck gills — all instinct, no thumbs.",
+        "powers_delta": [
+          "Baseline form: pure instinct — tracking, pouncing, tearing",
+          "− No speech and no eyes; sensory gills are a weak point"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": {
+        "design_notes": "Returns wearing the Ultimatrix on a green collar harness.",
+        "powers_delta": [
+          "≈ Same senses and savagery",
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Wildmutt — bigger, redder, armor-plated, with a barbed scorpion-like tail.",
+        "powers_delta": [
+          "+ Speech — the evolved form can actually talk",
+          "+ Barbed tail strikes",
+          "+ Mass and muscle roughly doubled"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "A flashback regular — shaggier coat and heavier front knuckles.",
+        "powers_delta": [
+          "≈ Kit unchanged"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "ghostfreak",
+    "name": "Ghostfreak",
+    "species": "Ectonurite",
+    "homeworld": "Anur Phaetos",
+    "powers": [
+      "Intangibility and invisibility",
+      "Flight",
+      "Possessing hosts",
+      "Tentacles hidden beneath a chest flap",
+      "Peeling skin to reveal the true Ectonurite form"
+    ],
+    "powerTypes": ["stealth", "flight"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Permanent Retirement" },
+    "forms": {
+      "original": {
+        "design_notes": "A one-eyed spectral husk with track lines across its skin — secretly Zs'Skayr, a living prisoner inside the watch.",
+        "powers_delta": [
+          "Baseline form: phasing, vanishing, possession",
+          "− Retired when the alien's mind escaped the Omnitrix and turned on Ben"
+        ],
+        "image": null
+      },
+      "alienForce": {
+        "design_notes": "Re-unlocked with a slimmer build, a single track-eye, and inverted color accents.",
+        "powers_delta": [
+          "+ Usable again with Zs'Skayr's personality safely suppressed",
+          "≈ Full phasing suite intact"
+        ],
+        "image": null
+      },
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Anur-arc redesign — stitched skin, hooked claws, and a heavier crypt aesthetic.",
+        "powers_delta": [
+          "+ Tentacle reveal used as an active weapon rather than a horror beat",
+          "≈ Sunlight is still lethal to the unpeeled true form"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "cannonbolt",
+    "name": "Cannonbolt",
+    "species": "Arburian Pelarota",
+    "homeworld": "Arburia",
+    "powers": [
+      "Curling into an armored sphere",
+      "Ricochet rolling attacks",
+      "Near-impervious back plating",
+      "Crushing body slams"
+    ],
+    "powerTypes": ["strength", "speed"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "The Big Tick" },
+    "forms": {
+      "original": {
+        "design_notes": "A mid-series unlock — a hulking white-and-yellow armadillo that trades finesse for bowling-ball physics.",
+        "powers_delta": [
+          "Baseline form: sphere mode, ricochet strikes, shell shielding",
+          "− Top-heavy and clumsy when standing upright"
+        ],
+        "image": null
+      },
+      "alienForce": null,
+      "ultimateAlien": {
+        "design_notes": "Plating gains segmented trim under the Ultimatrix — a dependable mid-fight pick.",
+        "powers_delta": [
+          "≈ Same sphere game",
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Cannonbolt — a blue-grey shell studded with retractable metal spikes.",
+        "powers_delta": [
+          "+ Spiked sphere mode shreds what the base form just bounced off",
+          "+ Shell now shrugs off sustained energy fire"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Rounder, brighter, with bolt-studded shoulder plates.",
+        "powers_delta": [
+          "≈ Kit unchanged — still Ben's panic button"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "waybig",
+    "name": "Way Big",
+    "species": "To'kustar",
+    "homeworld": "Born inside cosmic storms",
+    "powers": [
+      "Roughly 100-foot kaiju frame",
+      "Colossal strength and durability",
+      "Cosmic ray beam fired from crossed wrists",
+      "Blade-like head fin"
+    ],
+    "powerTypes": ["size", "strength", "energy"],
+    "firstAppearance": { "series": "Ben 10 (2005)", "episode": "Secret of the Omnitrix (movie)" },
+    "forms": {
+      "original": {
+        "design_notes": "Debuted in the movie — a white kaiju with red accents and a head fin like a broadcast tower.",
+        "powers_delta": [
+          "Baseline form: city-scale strength and the crossed-arm cosmic ray"
+        ],
+        "image": null
+      },
+      "alienForce": {
+        "design_notes": "Same silhouette with the era's green-ringed styling — saved for endgame fights like the Vilgax finale.",
+        "powers_delta": [
+          "≈ Unchanged — there is not much to improve at 100 feet"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Ultimatrix-era detailing on the classic frame.",
+        "powers_delta": [
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Way Big — blue and gold, taller still, with blade fins along the forearms.",
+        "powers_delta": [
+          "+ Cosmic ray now fires one-handed like a sidearm",
+          "+ Flight",
+          "+ Size and durability pushed even further"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Chunkier proportions and bolder red patterning.",
+        "powers_delta": [
+          "≈ Same overwhelming kit"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "echoecho",
+    "name": "Echo Echo",
+    "species": "Sonorosian",
+    "homeworld": "Sonorosia",
+    "powers": [
+      "Self-duplication with a shared hive mind",
+      "Sonic screams",
+      "Wall-of-sound containment fields",
+      "Echolocation",
+      "Duplicate relays to bounce sound around corners"
+    ],
+    "powerTypes": ["sonic"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Ben 10 Returns: Part 2" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "Debut form — a squat white silicon body like a walking amplifier, with a port-numbered backpack.",
+        "powers_delta": [
+          "Baseline form: clone swarms and layered sonic attacks"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Sleeker casing under the Ultimatrix, with evolution on tap.",
+        "powers_delta": [
+          "≈ Same duplication logic",
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Echo Echo — a tall blue chassis with detachable speaker discs orbiting the body.",
+        "powers_delta": [
+          "+ Flying sonic discs that surround targets and detonate on command",
+          "+ Sonic doom: an inescapable 360° scream",
+          "− Loses mass self-duplication in exchange for the discs"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Rounder head and cleaner casing — more MP3 player than amp stack.",
+        "powers_delta": [
+          "≈ Kit unchanged"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "chromastone",
+    "name": "Chromastone",
+    "species": "Crystalsapien",
+    "homeworld": "Petropia",
+    "powers": [
+      "Absorbing virtually any energy attack",
+      "Redirecting absorbed energy as ultraviolet beams",
+      "Crystal-hard body",
+      "Refracting light around himself",
+      "Flight (demonstrated later)"
+    ],
+    "powerTypes": ["energy", "flight"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Ben 10 Returns: Part 2" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "A magenta crystal monolith with a single violet eye — shattered mid-series by Vilgax and reborn through Diamondhead's crystal.",
+        "powers_delta": [
+          "Baseline form: soak the enemy's blast, hand it back brighter"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Back in rotation with sharper facet lines.",
+        "powers_delta": [
+          "+ Flight demonstrated",
+          "≈ Absorption ceiling keeps climbing"
+        ],
+        "image": null
+      },
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "More jagged crystal spurs and a deeper purple body tone.",
+        "powers_delta": [
+          "≈ Same energy-conversion suite"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "spidermonkey",
+    "name": "Spidermonkey",
+    "species": "Arachnichimp",
+    "homeworld": "Aranhaschimmia",
+    "powers": [
+      "Web-spinning from the tail",
+      "Four arms and a prehensile tail",
+      "Wall-crawling",
+      "Monkey-bar acrobatics and agility"
+    ],
+    "powerTypes": ["speed", "stealth"],
+    "firstAppearance": { "series": "Alien Force", "episode": "What Are Little Girls Made Of?" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "A blue four-armed monkey with spider eyes and a chattering laugh.",
+        "powers_delta": [
+          "Baseline form: webs, walls, and relentless acrobatics"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "The same acrobat with Ultimatrix styling and an evolution option.",
+        "powers_delta": [
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Spidermonkey — a hulking gorilla torso carried on four spider legs.",
+        "powers_delta": [
+          "+ Gorilla-class strength",
+          "+ Webbing now spun from the mouth",
+          "− Trades away most of the base form's agility"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Slimmer build, bigger eyes, tidier fur patterning.",
+        "powers_delta": [
+          "≈ Kit unchanged"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "bigchill",
+    "name": "Big Chill",
+    "species": "Necrofriggian",
+    "homeworld": "Kylmyys",
+    "powers": [
+      "Intangibility",
+      "Freezing breath and touch",
+      "Flight",
+      "Wings and antennae fold into a hooded cloak",
+      "Survives vacuum and extreme temperatures"
+    ],
+    "powerTypes": ["ice", "stealth", "flight"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Kevin's Big Score" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "A moth-like wraith whose wings close into a poncho — famously laid eggs and briefly hijacked Ben's behavior to do it.",
+        "powers_delta": [
+          "Baseline form: phase through, flash-freeze, fly off",
+          "+ Revealed reproduction cycle — the offspring flew off into space"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Ultimatrix-era styling on a stealth staple.",
+        "powers_delta": [
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Big Chill — a red-and-black moth wreathed in cold flame.",
+        "powers_delta": [
+          "+ Ice flames: fire that freezes whatever it touches",
+          "+ Even deeper cold output"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Sharper wing silhouette and a moodier blue palette.",
+        "powers_delta": [
+          "≈ Kit unchanged"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "swampfire",
+    "name": "Swampfire",
+    "species": "Methanosian",
+    "homeworld": "Methanos",
+    "powers": [
+      "Fire projection fueled by internal methane",
+      "Commanding and accelerating plant growth",
+      "Regenerating from nearly any damage",
+      "Seed bombs and vine snares",
+      "Sleep spores"
+    ],
+    "powerTypes": ["fire", "nature"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Ben 10 Returns: Part 1" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "The face of the rebooted roster — a walking mangrove with flame-red palms and a smell to match.",
+        "powers_delta": [
+          "Baseline form: fire, plant command, and regeneration in one package"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Largely unchanged, with the Ultimatrix opening the evolution door.",
+        "powers_delta": [
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Swampfire — bark hardens into blue-flamed tree hide with napalm pods along the shoulders.",
+        "powers_delta": [
+          "+ Blue napalm pods: hotter, stickier fire",
+          "− Slower, with regeneration taking a back seat"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Mid-series 'blossoming' — the body matures into a red-petaled, cleaner-lined adult form.",
+        "powers_delta": [
+          "+ Stronger fire control after the blossom",
+          "≈ Plant command and regeneration intact"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "humungousaur",
+    "name": "Humungousaur",
+    "species": "Vaxasaurian",
+    "homeworld": "Terradino",
+    "powers": [
+      "Dinosaur-class super strength",
+      "Growing from 12 to roughly 60 feet",
+      "Armor plates emerge at full size",
+      "Thick, blast-resistant hide",
+      "Tail sweeps"
+    ],
+    "powerTypes": ["strength", "size"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Ben 10 Returns: Part 2" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "Ben's new default heavy — a brown dinosaur strongman who answers most problems by getting bigger.",
+        "powers_delta": [
+          "Baseline form: strength that scales with size"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "The same bruiser, now evolution-ready.",
+        "powers_delta": [
+          "+ Evolution unlocked via the Ultimatrix"
+        ],
+        "image": null
+      },
+      "ultimateForm": {
+        "design_notes": "Ultimate Humungousaur — ankylosaur armor, a mace tail, and hands that open into missile racks.",
+        "powers_delta": [
+          "+ Bio-missile barrages from the hands",
+          "+ Locked at full size with heavier armor"
+        ],
+        "image": null
+      },
+      "omniverse": {
+        "design_notes": "Hunched posture, smaller head, duller earth tones.",
+        "powers_delta": [
+          "≈ Strength unchanged; the growth trick is used more sparingly"
+        ],
+        "image": null
+      }
+    }
+  },
+  {
+    "id": "jetray",
+    "name": "Jetray",
+    "species": "Aerophibian",
+    "homeworld": "Aeropela",
+    "powers": [
+      "Faster-than-sound flight",
+      "Equally quick underwater",
+      "Neuroshock blasts from eyes and tail",
+      "Slicing wing edges"
+    ],
+    "powerTypes": ["speed", "flight", "energy"],
+    "firstAppearance": { "series": "Alien Force", "episode": "Ben 10 Returns: Part 2" },
+    "forms": {
+      "original": null,
+      "alienForce": {
+        "design_notes": "A red manta-ray speedster that quietly took XLR8's job as the fast option.",
+        "powers_delta": [
+          "Baseline form: air and sea superiority with stun blasts"
+        ],
+        "image": null
+      },
+      "ultimateAlien": {
+        "design_notes": "Still the commute of choice; the design language barely shifts.",
+        "powers_delta": [
+          "≈ No notable changes"
+        ],
+        "image": null
+      },
+      "ultimateForm": null,
+      "omniverse": null
+    }
+  },
+  {
+    "id": "feedback",
+    "name": "Feedback",
+    "species": "Conductoid",
+    "homeworld": "Teslavorr Nebula",
+    "powers": [
+      "Drinking electricity through antennae and tail plugs",
+      "Re-firing absorbed charge as energy blasts",
+      "Draining machines and energy beings dry",
+      "Lean acrobatic frame"
+    ],
+    "powerTypes": ["energy", "speed"],
+    "firstAppearance": { "series": "Omniverse", "episode": "The More Things Change: Part 1" },
+    "forms": {
+      "original": null,
+      "alienForce": null,
+      "ultimateAlien": null,
+      "ultimateForm": null,
+      "omniverse": {
+        "design_notes": "Omniverse's signature alien — a black conductor-bodied imp with plug-tipped fingers and one green eye; young Ben's old favorite, lost to Malware and re-unlocked years later.",
+        "powers_delta": [
+          "Baseline form: absorb anything with a current, return it with interest",
+          "+ Re-unlocked after being destroyed in Ben's past — the emotional core of the series"
+        ],
+        "image": null
+      }
+    }
+  }
+]
